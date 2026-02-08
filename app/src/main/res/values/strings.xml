@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Lab. work №1</string>
+    <string name="app_name_full">Laboratory work №1</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Main</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="email" translatable="false">dga271202@mail.ru</string>
+    <string name="phone" translatable="false">+7 950 163 83 02</string>
+    <string name="student">Dudarev Grigorii</string>
+    <string name="student_group">B23-191-2</string>
+</resources>

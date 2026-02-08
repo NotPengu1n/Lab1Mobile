@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лаб. работа №1</string>
+    <string name="app_name_full">Лабораторная работа №1</string>
+    <string name="action_settings">Настройки</string>
+    <string name="first_fragment_label">Главная</string>
+    <string name="second_fragment_label">Вторая страница</string>
+    <string name="next">Далее</string>
+    <string name="previous">Назад</string>
+    <string name="student">Дударев Григорий</string>
+    <string name="student_group">Б23-191-2</string>
+</resources>

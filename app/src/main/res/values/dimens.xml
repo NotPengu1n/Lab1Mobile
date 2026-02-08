@@ -1,0 +1,14 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Размер текста -->
+    <dimen name="text_size_small">10sp</dimen>
+    <dimen name="text_size_medium">14sp</dimen>
+    <dimen name="text_size_big">18sp</dimen>
+    <dimen name="text_size_large">22sp</dimen>
+    <dimen name="text_size_xlarge">26sp</dimen>
+
+    <!-- Отступы -->
+    <dimen name="weight_spase_small">5</dimen>
+    <dimen name="weight_spase_medium">10</dimen>
+</resources>
